@@ -1,0 +1,15 @@
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\bin\Debug\net9.0\UserSystem.exe
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\bin\Debug\net9.0\UserSystem.deps.json
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\bin\Debug\net9.0\UserSystem.runtimeconfig.json
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\bin\Debug\net9.0\UserSystem.dll
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\bin\Debug\net9.0\UserSystem.pdb
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\UserSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\UserSystem.AssemblyInfoInputs.cache
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\UserSystem.AssemblyInfo.cs
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\UserSystem.csproj.CoreCompileInputs.cache
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\UserSystem.sourcelink.json
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\UserSystem.dll
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\refint\UserSystem.dll
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\UserSystem.pdb
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\UserSystem.genruntimeconfig.cache
+C:\Users\Sobbing Cat\Documents\git\school\C#\UserSystem\obj\Debug\net9.0\ref\UserSystem.dll
